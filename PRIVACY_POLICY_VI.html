@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính Sách Bảo Mật — Lendy</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #fafaf8;
+      --surface: #ffffff;
+      --border: #e8e6e1;
+      --text-primary: #1a1917;
+      --text-secondary: #6b6860;
+      --text-muted: #9b9890;
+      --accent: #2d6a4f;
+      --accent-light: #e8f4ee;
+      --tag-bg: #f0ede8;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* Header */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 32px 0 28px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .app-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--accent);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .app-icon svg { width: 22px; height: 22px; fill: white; }
+
+    .header-text h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .header-text p {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Layout */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Meta bar */
+    .meta-bar {
+      padding: 20px 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .meta-tag {
+      background: var(--tag-bg);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 20px;
+      letter-spacing: 0.01em;
+    }
+
+    /* Divider */
+    hr { border: none; border-top: 1px solid var(--border); margin: 0; }
+
+    /* Content */
+    .content { padding: 40px 0 80px; }
+
+    section { margin-bottom: 48px; }
+
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--text-primary);
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin: 24px 0 10px;
+      letter-spacing: 0.01em;
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+      font-size: 15px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      margin: 10px 0 14px;
+    }
+
+    ul li {
+      color: var(--text-secondary);
+      font-size: 15px;
+      padding: 5px 0 5px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 4px;
+      top: 14px;
+      width: 5px;
+      height: 5px;
+      background: var(--accent);
+      border-radius: 50%;
+      opacity: 0.6;
+    }
+
+    strong { color: var(--text-primary); font-weight: 600; }
+
+    em { font-style: italic; color: var(--text-muted); }
+
+    /* Intro section */
+    .intro-box {
+      background: var(--accent-light);
+      border: 1px solid #c8e6d4;
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+
+    .intro-box p {
+      color: #2d6a4f;
+      font-size: 15px;
+      margin: 0;
+    }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; margin: 14px 0; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    thead tr {
+      background: var(--tag-bg);
+    }
+
+    th {
+      text-align: left;
+      padding: 10px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    td {
+      padding: 10px 14px;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    table { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+
+    /* Don't list */
+    .dont-list {
+      background: #fff8f0;
+      border: 1px solid #f0dcc8;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-top: 14px;
+    }
+
+    .dont-list p {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #a06030;
+      margin-bottom: 8px;
+    }
+
+    .dont-list ul li { color: #8a5030; font-size: 14px; }
+    .dont-list ul li::before { background: #c07040; }
+
+    /* Rights block */
+    .rights-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-top: 16px;
+    }
+
+    .rights-block p {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .rights-block p:last-child { margin-bottom: 0; }
+
+    /* Links */
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Contact */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .contact-avatar {
+      width: 44px;
+      height: 44px;
+      background: var(--accent-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 18px;
+    }
+
+    .contact-info p { margin: 0; font-size: 15px; }
+    .contact-info .name { font-weight: 600; color: var(--text-primary); }
+    .contact-info .email { color: var(--accent); font-size: 14px; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    @media (max-width: 600px) {
+      body { font-size: 15px; }
+      h2 { font-size: 19px; }
+      .content { padding: 28px 0 60px; }
+      section { margin-bottom: 36px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="app-icon">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+      </svg>
+    </div>
+    <div class="header-text">
+      <h1>Chính Sách Bảo Mật</h1>
+      <p>Lendy — Quản Lý Nợ Cá Nhân</p>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="meta-bar">
+    <span class="meta-tag">Hiệu lực: 18 tháng 5, 2026</span>
+    <span class="meta-tag">Cập nhật: 18 tháng 5, 2026</span>
+    <span class="meta-tag">com.lendy.app</span>
+    <span class="meta-tag">Android &amp; iOS</span>
+  </div>
+</div>
+
+<hr />
+
+<div class="container">
+  <div class="content">
+
+    <!-- Mục 1 -->
+    <section>
+      <h2>1. Giới Thiệu</h2>
+      <div class="intro-box">
+        <p>Lendy là ứng dụng quản lý tài chính cá nhân giúp bạn theo dõi các khoản tiền cho mượn và đi vay trong cuộc sống. Chính Sách Bảo Mật này giải thích những thông tin chúng tôi thu thập, cách chúng tôi sử dụng, và quyền của bạn đối với dữ liệu của mình.</p>
+      </div>
+      <p>Nhà phát triển: <strong>Trương Phương Nam</strong> &nbsp;·&nbsp; Liên hệ: <a href="mailto:phuongnamtruong.it@gmail.com">phuongnamtruong.it@gmail.com</a></p>
+    </section>
+
+    <!-- Mục 2 -->
+    <section>
+      <h2>2. Thông Tin Chúng Tôi Thu Thập</h2>
+
+      <h3>2.1 Thông Tin Bạn Cung Cấp</h3>
+      <p>Toàn bộ dữ liệu tài chính cá nhân bạn nhập vào hiện được lưu trữ <strong>chỉ trên thiết bị của bạn</strong> và không được tải lên bất kỳ dịch vụ đám mây nào:</p>
+      <ul>
+        <li><strong>Thông tin liên hệ</strong>: Tên và số điện thoại (tuỳ chọn) của những người bạn cho mượn hoặc vay tiền</li>
+        <li><strong>Dữ liệu giao dịch</strong>: Số tiền, loại giao dịch (cho mượn/thu hồi/đi vay/trả nợ), ngày thực hiện, ngày hẹn trả, và ghi chú cá nhân</li>
+        <li><strong>Khoản nợ</strong>: Số dư còn lại, trạng thái thanh toán, và lịch sử giao dịch</li>
+      </ul>
+
+      <h3>2.2 Thông Tin Thu Thập Tự Động</h3>
+      <ul>
+        <li><strong>Mã thiết bị ẩn danh</strong>: Một mã định danh được tạo ngẫu nhiên và lưu trên thiết bị của bạn. Mã này chỉ được dùng để xác thực các yêu cầu đến dịch vụ phân tích AI và kiểm soát giới hạn sử dụng hàng ngày của tính năng đó. Mã này không bao giờ được liên kết với danh tính hay dữ liệu tài chính của bạn.</li>
+      </ul>
+
+      <h3>2.3 Nhập Liệu Bằng AI (Tính Năng Thêm Nhanh)</h3>
+      <p>Khi bạn dùng tính năng "Thêm Nhanh" để nhập giao dịch bằng ngôn ngữ tự nhiên (ví dụ: <em>"Cho Minh mượn 500k, hẹn trả cuối tháng"</em>):</p>
+      <ul>
+        <li>Đoạn văn bản bạn nhập được gửi đến dịch vụ phân tích AI bảo mật của chúng tôi để trích xuất thông tin giao dịch.</li>
+        <li>Để xử lý văn bản của bạn, hệ thống backend sử dụng Google Gemini API. Chỉ văn bản bạn nhập trong ô Thêm Nhanh được truyền đi; không có dữ liệu tài chính, tên liên hệ hay bất kỳ dữ liệu nào khác trong ứng dụng được gửi kèm.</li>
+        <li><strong>Văn bản này không được lưu lại trên máy chủ của chúng tôi hay bởi nhà cung cấp AI sau khi xử lý.</strong></li>
+        <li>Các yêu cầu được xác thực bằng chữ ký mật mã theo tiêu chuẩn ngành để ngăn chặn truy cập trái phép.</li>
+        <li>Kết quả phân tích (số tiền, tên người, ngày, loại giao dịch) được trả về thiết bị của bạn và lưu cục bộ.</li>
+      </ul>
+    </section>
+
+    <!-- Mục 3 -->
+    <section>
+      <h2>3. Dịch Vụ Bên Thứ Ba</h2>
+      <p>Lendy tích hợp các dịch vụ bên thứ ba sau, mỗi dịch vụ có chính sách bảo mật riêng:</p>
+
+      <h3>3.1 Google AdMob (Quảng Cáo)</h3>
+      <p>Lendy hiển thị quảng cáo được cung cấp bởi Google AdMob.</p>
+      <ul>
+        <li>AdMob có thể thu thập và sử dụng dữ liệu để phục vụ quảng cáo được cá nhân hoá, bao gồm mã định danh thiết bị (như IDFA trên iOS), địa chỉ IP, và dữ liệu tương tác trong ứng dụng.</li>
+        <li><strong>Tại Khu vực Kinh tế Châu Âu (EEA) và Vương quốc Anh</strong>: Chúng tôi sử dụng Nền tảng Nhắn tin Người dùng (UMP) của Google để thu thập sự đồng ý của bạn trước khi hiển thị quảng cáo được cá nhân hoá. Bạn có thể từ chối bất kỳ lúc nào.</li>
+        <li><strong>Trên iOS</strong>: Chúng tôi yêu cầu quyền thông qua framework App Tracking Transparency (ATT) của Apple trước khi theo dõi hoạt động của bạn cho mục đích cá nhân hoá quảng cáo. Bạn có thể từ chối quyền này.</li>
+        <li>Nếu bạn từ chối, bạn vẫn sẽ thấy quảng cáo nhưng chúng sẽ không được cá nhân hoá.</li>
+        <li>Xem <a href="https://policies.google.com/privacy" target="_blank">Chính sách Bảo mật của Google</a> để biết thêm chi tiết.</li>
+      </ul>
+
+      <h3>3.2 Firebase Crashlytics</h3>
+      <p>Lendy sử dụng Firebase Crashlytics trên Android và iOS để phát hiện và báo cáo sự cố ứng dụng.</p>
+      <ul>
+        <li>Báo cáo sự cố bao gồm thông tin kỹ thuật ẩn danh (stack trace, model thiết bị, phiên bản hệ điều hành, phiên bản ứng dụng).</li>
+        <li>Báo cáo sự cố <strong>không</strong> bao gồm dữ liệu tài chính, tên liên hệ, hay bất kỳ thông tin nhận dạng cá nhân nào.</li>
+        <li>Xem <a href="https://firebase.google.com/support/privacy" target="_blank">Chính sách Bảo mật Firebase</a> để biết thêm chi tiết.</li>
+      </ul>
+
+      <h3>3.3 Dịch Vụ Phân Tích AI</h3>
+      <p>Tính năng phân tích giao dịch bằng AI được xử lý thông qua dịch vụ backend bảo mật của chúng tôi.</p>
+      <ul>
+        <li>Chỉ văn bản bạn nhập trong ô Thêm Nhanh được truyền đi.</li>
+        <li>Không có dữ liệu tài chính, tên liên hệ hay dữ liệu nào khác trong ứng dụng được gửi đến backend.</li>
+        <li>Tất cả các yêu cầu đều được mã hoá khi truyền tải (HTTPS).</li>
+      </ul>
+
+      <h3>3.4 Google Gemini API (Xử Lý AI)</h3>
+      <p>Văn bản bạn nhập trong tính năng Thêm Nhanh được xử lý bởi Google Gemini API để trích xuất thông tin giao dịch có cấu trúc.</p>
+      <ul>
+        <li>Chỉ văn bản nhập trong ô Thêm Nhanh được gửi đến API của Google. Không có dữ liệu nào khác trong ứng dụng được truyền đi.</li>
+        <li>Google không lưu giữ văn bản này sau khi xử lý, theo chính sách sử dụng dữ liệu API của họ.</li>
+        <li>Xem <a href="https://policies.google.com/privacy" target="_blank">Chính sách Bảo mật của Google</a> để biết thêm chi tiết.</li>
+      </ul>
+    </section>
+
+    <!-- Mục 4 -->
+    <section>
+      <h2>4. Cách Chúng Tôi Sử Dụng Thông Tin</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Dữ liệu</th>
+              <th>Mục đích</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Dữ liệu tài chính (liên hệ, giao dịch, khoản nợ)</td>
+              <td>Chức năng cốt lõi — theo dõi, tính số dư, hiển thị lịch sử</td>
+            </tr>
+            <tr>
+              <td>Mã thiết bị ẩn danh</td>
+              <td>Xác thực yêu cầu phân tích AI và kiểm soát giới hạn sử dụng hàng ngày</td>
+            </tr>
+            <tr>
+              <td>Văn bản nhập trong Thêm Nhanh</td>
+              <td>Xử lý qua AI để trích xuất thông tin giao dịch</td>
+            </tr>
+            <tr>
+              <td>Báo cáo sự cố</td>
+              <td>Xác định và sửa lỗi ứng dụng</td>
+            </tr>
+            <tr>
+              <td>Dữ liệu quảng cáo</td>
+              <td>Phục vụ quảng cáo phù hợp</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="dont-list">
+        <p>Chúng tôi không</p>
+        <ul>
+          <li>Bán dữ liệu cá nhân của bạn cho bất kỳ bên thứ ba nào</li>
+          <li>Sử dụng dữ liệu tài chính của bạn cho mục đích nhắm mục tiêu quảng cáo</li>
+          <li>Chia sẻ tên liên hệ hay dữ liệu giao dịch của bạn với bất kỳ bên thứ ba nào</li>
+          <li>Lưu trữ dữ liệu tài chính cá nhân của bạn trên bất kỳ máy chủ nào</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Mục 5 -->
+    <section>
+      <h2>5. Lưu Trữ và Bảo Mật Dữ Liệu</h2>
+      <ul>
+        <li><strong>Toàn bộ dữ liệu tài chính cá nhân</strong> (liên hệ, giao dịch, khoản nợ) hiện được lưu trữ độc quyền trong cơ sở dữ liệu cục bộ trên thiết bị của bạn.</li>
+        <li><strong>Không yêu cầu tài khoản hay đăng nhập</strong> — ứng dụng hoạt động hoàn toàn ngoại tuyến cho dữ liệu cá nhân.</li>
+        <li><strong>Xoá ứng dụng</strong> sẽ xoá vĩnh viễn toàn bộ dữ liệu được lưu cục bộ trên thiết bị của bạn.</li>
+        <li>Dữ liệu truyền đến các dịch vụ bên thứ ba (phân tích AI, báo cáo sự cố, quảng cáo) được bảo vệ bằng mã hoá HTTPS khi truyền tải.</li>
+        <li><strong>Đồng bộ đám mây trong tương lai</strong>: Một bản cập nhật trong tương lai có thể giới thiệu tính năng sao lưu và đồng bộ đám mây tuỳ chọn. Nếu được thêm vào, Chính Sách Bảo Mật này sẽ được cập nhật và bạn sẽ được thông báo trước khi tính năng có hiệu lực. Việc tham gia sẽ là tuỳ chọn.</li>
+      </ul>
+    </section>
+
+    <!-- Mục 6 -->
+    <section>
+      <h2>6. Quyền Truy Cập Chúng Tôi Yêu Cầu</h2>
+      <h3>Android</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Quyền</th><th>Lý do</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Truy cập Internet</td>
+              <td>Kết nối đến dịch vụ phân tích AI và tải quảng cáo</td>
+            </tr>
+            <tr>
+              <td>Thông báo</td>
+              <td>Gửi nhắc nhở khi khoản nợ sắp đến hạn (yêu cầu cấp quyền khi chạy trên Android 13+)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>iOS</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Quyền</th><th>Lý do</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Thông báo</td>
+              <td>Gửi nhắc nhở khi khoản nợ sắp đến hạn</td>
+            </tr>
+            <tr>
+              <td>App Tracking Transparency (ATT)</td>
+              <td>Bắt buộc theo yêu cầu của Apple trước khi AdMob có thể phục vụ quảng cáo được cá nhân hoá</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Mục 7 -->
+    <section>
+      <h2>7. Quyền Bảo Mật Của Bạn</h2>
+      <p>Vì toàn bộ dữ liệu tài chính cá nhân được lưu trữ cục bộ trên thiết bị của bạn, bạn có toàn quyền kiểm soát mọi lúc:</p>
+      <ul>
+        <li><strong>Truy cập</strong>: Mở ứng dụng để xem toàn bộ dữ liệu của bạn bất kỳ lúc nào.</li>
+        <li><strong>Chỉnh sửa</strong>: Sửa đổi bất kỳ liên hệ, giao dịch hay khoản nợ nào trực tiếp trong ứng dụng.</li>
+        <li><strong>Xoá</strong>: Xoá từng bản ghi riêng lẻ hoặc gỡ cài đặt ứng dụng để xoá toàn bộ dữ liệu.</li>
+        <li><strong>Từ chối quảng cáo được cá nhân hoá</strong>: Từ chối quyền ATT (iOS), phản hồi hộp thoại đồng ý (EEA/Vương quốc Anh), hoặc điều chỉnh cài đặt quảng cáo trong cài đặt thiết bị của bạn.</li>
+      </ul>
+      <div class="rights-block">
+        <p><strong>Cư dân California (CCPA):</strong> Chúng tôi không bán thông tin cá nhân. Bạn có quyền biết dữ liệu nào được thu thập và yêu cầu xoá dữ liệu. Vui lòng liên hệ chúng tôi theo địa chỉ email bên dưới.</p>
+        <p><strong>Cư dân EEA/Vương quốc Anh (GDPR):</strong> Bạn có quyền truy cập, chỉnh sửa, xoá và hạn chế xử lý dữ liệu cá nhân. Vì dữ liệu tài chính chỉ được lưu trên thiết bị của bạn, bạn có thể thực hiện các quyền này trực tiếp trong ứng dụng. Đối với dữ liệu được xử lý bởi bên thứ ba (AdMob, Crashlytics, Google Gemini), vui lòng tham khảo chính sách tương ứng của họ hoặc liên hệ chúng tôi.</p>
+      </div>
+    </section>
+
+    <!-- Mục 8 -->
+    <section>
+      <h2>8. Quyền Riêng Tư Của Trẻ Em</h2>
+      <p>Lendy không dành cho trẻ em dưới 13 tuổi (hoặc dưới 16 tuổi tại EEA/Vương quốc Anh). Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em. Nếu bạn cho rằng một trẻ em đã cung cấp thông tin qua ứng dụng, vui lòng liên hệ chúng tôi để có thể thực hiện các biện pháp phù hợp.</p>
+    </section>
+
+    <!-- Mục 9 -->
+    <section>
+      <h2>9. Thời Gian Lưu Trữ Dữ Liệu</h2>
+      <ul>
+        <li><strong>Dữ liệu cục bộ trên thiết bị</strong>: Được lưu giữ cho đến khi bạn xoá trong ứng dụng hoặc gỡ cài đặt ứng dụng.</li>
+        <li><strong>Văn bản nhập trong Thêm Nhanh</strong>: Không được lưu giữ trên máy chủ của chúng tôi hay bởi Google Gemini API; bị xoá ngay sau khi xử lý.</li>
+        <li><strong>Báo cáo sự cố</strong>: Được lưu giữ bởi Firebase Crashlytics theo chính sách lưu trữ dữ liệu của họ.</li>
+        <li><strong>Dữ liệu quảng cáo</strong>: Được lưu giữ bởi Google AdMob theo chính sách lưu trữ dữ liệu của họ.</li>
+      </ul>
+    </section>
+
+    <!-- Mục 10 -->
+    <section>
+      <h2>10. Thay Đổi Chính Sách Bảo Mật</h2>
+      <p>Chúng tôi có thể cập nhật Chính Sách Bảo Mật này theo thời gian. Khi có thay đổi, chúng tôi sẽ cập nhật ngày "Cập nhật lần cuối" ở đầu tài liệu này. Chúng tôi khuyến khích bạn xem lại chính sách này định kỳ.</p>
+    </section>
+
+    <!-- Mục 11 -->
+    <section>
+      <h2>11. Liên Hệ</h2>
+      <p>Nếu bạn có bất kỳ câu hỏi, thắc mắc hay yêu cầu nào liên quan đến Chính Sách Bảo Mật này hoặc dữ liệu của bạn, vui lòng liên hệ:</p>
+      <div class="contact-card">
+        <div class="contact-avatar">👤</div>
+        <div class="contact-info">
+          <p class="name">Trương Phương Nam</p>
+          <p class="email"><a href="mailto:phuongnamtruong.it@gmail.com">phuongnamtruong.it@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>Chính Sách Bảo Mật này áp dụng cho ứng dụng Lendy (com.lendy.app) trên nền tảng Android và iOS.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Lendy</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #fafaf8;
+      --surface: #ffffff;
+      --border: #e8e6e1;
+      --text-primary: #1a1917;
+      --text-secondary: #6b6860;
+      --text-muted: #9b9890;
+      --accent: #2d6a4f;
+      --accent-light: #e8f4ee;
+      --tag-bg: #f0ede8;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* Header */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 32px 0 28px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .app-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--accent);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .app-icon svg { width: 22px; height: 22px; fill: white; }
+
+    .header-text h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .header-text p {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Layout */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Meta bar */
+    .meta-bar {
+      padding: 20px 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .meta-tag {
+      background: var(--tag-bg);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 20px;
+      letter-spacing: 0.01em;
+    }
+
+    /* Divider */
+    hr { border: none; border-top: 1px solid var(--border); margin: 0; }
+
+    /* Content */
+    .content { padding: 40px 0 80px; }
+
+    section { margin-bottom: 48px; }
+
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--text-primary);
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin: 24px 0 10px;
+      letter-spacing: 0.01em;
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+      font-size: 15px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      margin: 10px 0 14px;
+    }
+
+    ul li {
+      color: var(--text-secondary);
+      font-size: 15px;
+      padding: 5px 0 5px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 4px;
+      top: 14px;
+      width: 5px;
+      height: 5px;
+      background: var(--accent);
+      border-radius: 50%;
+      opacity: 0.6;
+    }
+
+    strong { color: var(--text-primary); font-weight: 600; }
+
+    em { font-style: italic; color: var(--text-muted); }
+
+    /* Intro section */
+    .intro-box {
+      background: var(--accent-light);
+      border: 1px solid #c8e6d4;
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+
+    .intro-box p {
+      color: #2d6a4f;
+      font-size: 15px;
+      margin: 0;
+    }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; margin: 14px 0; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    thead tr {
+      background: var(--tag-bg);
+    }
+
+    th {
+      text-align: left;
+      padding: 10px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    td {
+      padding: 10px 14px;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    table { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+
+    /* Don't list */
+    .dont-list {
+      background: #fff8f0;
+      border: 1px solid #f0dcc8;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-top: 14px;
+    }
+
+    .dont-list p {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #a06030;
+      margin-bottom: 8px;
+    }
+
+    .dont-list ul li { color: #8a5030; font-size: 14px; }
+    .dont-list ul li::before { background: #c07040; }
+
+    /* Rights block */
+    .rights-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-top: 16px;
+    }
+
+    .rights-block p {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .rights-block p:last-child { margin-bottom: 0; }
+
+    /* Links */
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Contact */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .contact-avatar {
+      width: 44px;
+      height: 44px;
+      background: var(--accent-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 18px;
+    }
+
+    .contact-info p { margin: 0; font-size: 15px; }
+    .contact-info .name { font-weight: 600; color: var(--text-primary); }
+    .contact-info .email { color: var(--accent); font-size: 14px; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    @media (max-width: 600px) {
+      body { font-size: 15px; }
+      h2 { font-size: 19px; }
+      .content { padding: 28px 0 60px; }
+      section { margin-bottom: 36px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="app-icon">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+      </svg>
+    </div>
+    <div class="header-text">
+      <h1>Privacy Policy</h1>
+      <p>Lendy — Personal Debt Tracker</p>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="meta-bar">
+    <span class="meta-tag">Effective: May 18, 2026</span>
+    <span class="meta-tag">Last Updated: May 18, 2026</span>
+    <span class="meta-tag">com.lendy.app</span>
+    <span class="meta-tag">Android &amp; iOS</span>
+  </div>
+</div>
+
+<hr />
+
+<div class="container">
+  <div class="content">
+
+    <!-- Section 1 -->
+    <section>
+      <h2>1. Introduction</h2>
+      <div class="intro-box">
+        <p>Lendy is a personal finance app that helps you track money you lend to and borrow from people in your life. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data.</p>
+      </div>
+      <p>Developer: <strong>Truong Phuong Nam</strong> &nbsp;·&nbsp; Contact: <a href="mailto:phuongnamtruong.it@gmail.com">phuongnamtruong.it@gmail.com</a></p>
+    </section>
+
+    <!-- Section 2 -->
+    <section>
+      <h2>2. Information We Collect</h2>
+
+      <h3>2.1 Information You Provide</h3>
+      <p>All personal financial data you enter is currently stored <strong>locally on your device only</strong> and is not uploaded to any cloud service:</p>
+      <ul>
+        <li><strong>Contact information</strong>: Names and optional phone numbers of people you lend to or borrow from</li>
+        <li><strong>Transaction data</strong>: Amounts, transaction types (lend/borrow/collect/repay), dates, due dates, and personal notes</li>
+        <li><strong>Debt records</strong>: Outstanding balances, repayment status, and transaction history</li>
+      </ul>
+
+      <h3>2.2 Automatically Collected Information</h3>
+      <ul>
+        <li><strong>Anonymous Device ID</strong>: A randomly generated identifier stored locally on your device. This ID is used solely to authenticate requests to our AI parsing service and to enforce daily usage limits for that feature. It is never linked to your identity or financial data.</li>
+      </ul>
+
+      <h3>2.3 AI-Powered Input (Smart Add Feature)</h3>
+      <p>When you use the "Smart Add" feature to enter transactions using natural language (e.g., <em>"Lent John $50 for lunch"</em>):</p>
+      <ul>
+        <li>The text you type is sent to our secure AI parsing service to extract transaction details.</li>
+        <li>To process your text, our backend uses the Google Gemini API (a large language model service). Only the text you enter in the Smart Add field is transmitted; no financial records, contact names, or other app data are included.</li>
+        <li><strong>This text is not retained on our servers or by the AI provider after processing.</strong></li>
+        <li>Requests are authenticated using industry-standard cryptographic signatures to prevent unauthorized access.</li>
+        <li>The parsed result (amount, person name, date, type) is returned to your device and saved locally.</li>
+      </ul>
+    </section>
+
+    <!-- Section 3 -->
+    <section>
+      <h2>3. Third-Party Services</h2>
+      <p>Lendy integrates the following third-party services, each with their own privacy practices:</p>
+
+      <h3>3.1 Google AdMob (Advertising)</h3>
+      <p>Lendy displays advertisements provided by Google AdMob.</p>
+      <ul>
+        <li>AdMob may collect and use data to serve personalized ads, including device identifiers (such as IDFA on iOS), IP address, and app interaction data for ad measurement and personalization.</li>
+        <li><strong>In the European Economic Area (EEA) and United Kingdom</strong>: We use Google's User Messaging Platform (UMP) to collect your consent before serving personalized ads. You may opt out at any time.</li>
+        <li><strong>On iOS</strong>: We request permission via Apple's App Tracking Transparency (ATT) framework before tracking your activity for ad personalization. You may decline this permission.</li>
+        <li>If you opt out, you will still see ads, but they will not be personalized.</li>
+        <li>See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a> for details.</li>
+      </ul>
+
+      <h3>3.2 Firebase Crashlytics</h3>
+      <p>Lendy uses Firebase Crashlytics on Android and iOS to detect and report app crashes.</p>
+      <ul>
+        <li>Crash reports include anonymous technical information (stack traces, device model, OS version, app version).</li>
+        <li>Crash reports do <strong>not</strong> include your financial data, contact names, or any personally identifiable information.</li>
+        <li>See <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a> for details.</li>
+      </ul>
+
+      <h3>3.3 AI Parsing Backend</h3>
+      <p>Our AI transaction parsing feature is processed through our secure backend service.</p>
+      <ul>
+        <li>Only the text you enter in the Smart Add field is transmitted.</li>
+        <li>No financial records, contact names, or other app data are sent to our backend.</li>
+        <li>All requests are encrypted in transit (HTTPS).</li>
+      </ul>
+
+      <h3>3.4 Google Gemini API (AI Processing)</h3>
+      <p>The text you enter in the Smart Add feature is processed by the Google Gemini API to extract structured transaction details.</p>
+      <ul>
+        <li>Only your Smart Add text input is sent to Google's API. No other app data is transmitted.</li>
+        <li>Google does not retain this text after processing, in accordance with their API data usage policies.</li>
+        <li>See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a> for details.</li>
+      </ul>
+    </section>
+
+    <!-- Section 4 -->
+    <section>
+      <h2>4. How We Use Your Information</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Financial records (contacts, transactions, debt records)</td>
+              <td>Core app functionality — tracking, calculating balances, displaying history</td>
+            </tr>
+            <tr>
+              <td>Anonymous device ID</td>
+              <td>Authenticating AI parsing requests and enforcing daily usage limits</td>
+            </tr>
+            <tr>
+              <td>Smart Add text input</td>
+              <td>Processing via AI to extract transaction details</td>
+            </tr>
+            <tr>
+              <td>Crash reports</td>
+              <td>Identifying and fixing app bugs</td>
+            </tr>
+            <tr>
+              <td>Ad data</td>
+              <td>Serving relevant advertisements</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="dont-list">
+        <p>We do not</p>
+        <ul>
+          <li>Sell your personal data to any third party</li>
+          <li>Use your financial data for advertising targeting</li>
+          <li>Share your contact names or transaction data with any third party</li>
+          <li>Store your personal financial data on any server</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section 5 -->
+    <section>
+      <h2>5. Data Storage and Security</h2>
+      <ul>
+        <li><strong>All personal financial data</strong> (contacts, transactions, debt records) is currently stored exclusively in a local database on your device.</li>
+        <li><strong>No account or login is required</strong> — the app works entirely offline for personal data.</li>
+        <li><strong>Deleting the app</strong> permanently removes all locally stored data from your device.</li>
+        <li>Data transmitted to third-party services (AI parsing, crash reporting, advertising) is protected by HTTPS encryption in transit.</li>
+        <li><strong>Future cloud sync</strong>: A future update may introduce an optional cloud backup and sync feature. If added, this Privacy Policy will be updated and you will be notified before the feature becomes active. Participation will be opt-in.</li>
+      </ul>
+    </section>
+
+    <!-- Section 6 -->
+    <section>
+      <h2>6. Permissions We Request</h2>
+      <h3>Android</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Permission</th><th>Reason</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Internet Access</td>
+              <td>Connect to AI parsing service and load advertisements</td>
+            </tr>
+            <tr>
+              <td>Notifications</td>
+              <td>Send reminders when debts are approaching their due date (requested at runtime on Android 13+)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>iOS</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Permission</th><th>Reason</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Notifications</td>
+              <td>Send reminders when debts are approaching their due date</td>
+            </tr>
+            <tr>
+              <td>App Tracking Transparency (ATT)</td>
+              <td>Required by Apple before AdMob can serve personalized ads</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 7 -->
+    <section>
+      <h2>7. Your Privacy Rights</h2>
+      <p>Because all personal financial data is stored locally on your device, you have full control at all times:</p>
+      <ul>
+        <li><strong>Access</strong>: Open the app to view all your data at any time.</li>
+        <li><strong>Edit</strong>: Modify any contact, transaction, or debt record directly in the app.</li>
+        <li><strong>Delete</strong>: Delete individual records or uninstall the app to remove all data.</li>
+        <li><strong>Opt out of personalized ads</strong>: Decline ATT permission (iOS), respond to the consent dialog (EEA/UK), or adjust ad settings in your device settings.</li>
+      </ul>
+      <div class="rights-block">
+        <p><strong>California Residents (CCPA):</strong> We do not sell personal information. You have the right to know what data is collected and to request deletion. Contact us at the email below.</p>
+        <p><strong>EEA/UK Residents (GDPR):</strong> You have the right to access, rectify, erase, and restrict processing of personal data. Since financial data is stored only on your device, you can exercise these rights directly within the app. For data processed by third parties (AdMob, Crashlytics, Google Gemini), please refer to their respective policies or contact us.</p>
+      </div>
+    </section>
+
+    <!-- Section 8 -->
+    <section>
+      <h2>8. Children's Privacy</h2>
+      <p>Lendy is not intended for children under the age of 13 (or under 16 in the EEA/UK). We do not knowingly collect personal information from children. If you believe a child has provided information through the app, please contact us so we can take appropriate action.</p>
+    </section>
+
+    <!-- Section 9 -->
+    <section>
+      <h2>9. Data Retention</h2>
+      <ul>
+        <li><strong>Local device data</strong>: Retained until you delete it within the app or uninstall the app.</li>
+        <li><strong>AI parsing input</strong>: Not retained on our servers or by Google's Gemini API; discarded immediately after processing.</li>
+        <li><strong>Crash reports</strong>: Retained by Firebase Crashlytics per their data retention policy.</li>
+        <li><strong>Ad data</strong>: Retained by Google AdMob per their data retention policy.</li>
+      </ul>
+    </section>
+
+    <!-- Section 10 -->
+    <section>
+      <h2>10. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last Updated" date at the top of this document. We encourage you to review this policy periodically.</p>
+    </section>
+
+    <!-- Section 11 -->
+    <section>
+      <h2>11. Contact Us</h2>
+      <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact:</p>
+      <div class="contact-card">
+        <div class="contact-avatar">👤</div>
+        <div class="contact-info">
+          <p class="name">Truong Phuong Nam</p>
+          <p class="email"><a href="mailto:phuongnamtruong.it@gmail.com">phuongnamtruong.it@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>This Privacy Policy applies to the Lendy app (com.lendy.app) on Android and iOS platforms.</p>
+  </div>
+</footer>
+
+</body>
+</html>
